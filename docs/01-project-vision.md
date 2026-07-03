@@ -1,4 +1,3 @@
-
 # Job Application Tracker
 
 **Version:** 1.0
